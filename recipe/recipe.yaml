@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.4.4"
+  version: "1.4.5"
 
 package:
   name: arxiv-latex-cleaner
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/arxiv-latex-cleaner/arxiv_latex_cleaner-${{ version }}.tar.gz
-  sha256: d345b3aca3aeec55c2df2a6a90b46970289aa331ffa541dedd421b7e91b457ee
+  sha256: 9224c9cbde2c80c3b6b31f56712daae814dde15110c5c03f14609e3b10f671ae
 
 build:
   number: 0
